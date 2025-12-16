@@ -1,0 +1,23 @@
+{
+  "name": "assignment8-module-systems",
+  "version": "1.0.0",
+  "description": "A comprehensive demonstration of CommonJS and ES2015 module systems in Node.js, showcasing interoperability between both module formats.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "commonjs",
+    "esmodules",
+    "es2015",
+    "nodejs",
+    "modules",
+    "javascript"
+  ],
+  "author": "Merdan Rejepov",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
